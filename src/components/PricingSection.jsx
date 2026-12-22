@@ -56,7 +56,7 @@ export default function PricingSection() {
             </div>
           </motion.div>
 
-          {/* Craft Plus Tier */}
+          {/* Folio Plus Tier */}
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}

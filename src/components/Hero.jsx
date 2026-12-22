@@ -101,7 +101,7 @@ export default function Hero() {
             href="#cta"
             className="inline-flex items-center justify-center rounded-full bg-white/95 hover:bg-white text-[#111113] text-[13.5px] font-semibold px-6 py-2.5 border border-black/10 shadow-[0_6px_18px_-6px_rgba(17,17,19,0.16)] transition-all hover:-translate-y-0.5"
           >
-            Try Craft Free
+            Try Folio Free
           </a>
         </motion.div>
       </div>

@@ -24,7 +24,7 @@ export default function PlanSection() {
             </h3>
 
             <p className="text-[13.5px] leading-[1.6] text-[#3f3f46] mb-7">
-              Keep your ideas and tasks together where they belong. Craft embeds tasks directly in your documents, keeping your best thinking connected to what needs to get done.
+              Keep your ideas and tasks together where they belong. Folio embeds tasks directly in your documents, keeping your best thinking connected to what needs to get done.
             </p>
 
             <a
@@ -117,7 +117,7 @@ export default function PlanSection() {
                 <div className="flex items-start gap-2.5 p-2.5 rounded-xl bg-[#f8fafc] border border-black/[0.04]">
                   <span className="font-mono text-[10px] font-semibold text-[#64748b] pt-0.5">16:00</span>
                   <div>
-                    <div className="font-semibold text-[#111113]">Share this Craft page</div>
+                    <div className="font-semibold text-[#111113]">Share this Folio page</div>
                     <div className="text-[10px] text-[#71717a]">Design team workspace</div>
                   </div>
                 </div>

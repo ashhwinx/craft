@@ -55,7 +55,7 @@ export default function UseCases() {
           transition={{ duration: 0.6 }}
           className="font-editorial text-[34px] sm:text-[44px] leading-[1.12] tracking-[-0.02em] text-[#111113] mb-10"
         >
-          Craft isn&apos;t just for one thing,
+          Folio isn&apos;t just for one thing,
           <br />
           it&apos;s for <em className="italic font-normal">your</em> things.
         </motion.h2>
@@ -78,7 +78,7 @@ export default function UseCases() {
         </div>
       </div>
 
-      {/* How People Use Craft */}
+      {/* How People Use Folio */}
       <div className="max-w-[1160px] mx-auto px-6">
         <motion.h3
           initial={{ opacity: 0, y: 14 }}
@@ -87,7 +87,7 @@ export default function UseCases() {
           transition={{ duration: 0.55 }}
           className="font-editorial text-[30px] sm:text-[38px] text-center text-[#111113] tracking-[-0.02em] mb-10"
         >
-          How people use Craft
+          How people use Folio
         </motion.h3>
       </div>
 

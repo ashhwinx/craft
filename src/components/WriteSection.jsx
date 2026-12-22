@@ -151,7 +151,7 @@ export default function WriteSection() {
             </h3>
 
             <p className="text-[13.5px] leading-[1.6] text-[#1e293b]/85 mb-7">
-              In Craft, your writing never holds you back — capture ideas instantly across all your devices, then refine them when you&apos;re ready. Transform quick iPhone notes into documents you&apos;re proud to share.
+              In Folio, your writing never holds you back — capture ideas instantly across all your devices, then refine them when you&apos;re ready. Transform quick iPhone notes into documents you&apos;re proud to share.
             </p>
 
             <div className="grid grid-cols-2 gap-x-6 gap-y-4 mb-8">

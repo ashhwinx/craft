@@ -33,14 +33,14 @@ export default function App() {
         <OrganizeSection />
         <Testimonial
           align="right"
-          quote="Craft is the one tool you need for everything — effortless organisation, smooth navigation, and a workspace that adapts to your needs."
+          quote="Folio is the one tool you need for everything — effortless organisation, smooth navigation, and a workspace that adapts to your needs."
           author="Deanna"
           avatar="/images/person-anil.jpg"
         />
         <CustomizationSection />
         <Testimonial
           align="left"
-          quote="Craft is way more functional than Apple or Google Notes while being much easier to use than Notion."
+          quote="Folio is way more functional than Apple or Google Notes while being much easier to use than Notion."
           author="Leo"
           avatar="/images/person-sagar.jpg"
         />

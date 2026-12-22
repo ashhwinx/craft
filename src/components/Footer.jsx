@@ -48,11 +48,11 @@ const columns = [
   {
     title: 'DOWNLOAD',
     links: [
-      'Craft for iPhone',
-      'Craft for iPad',
-      'Craft for Mac',
-      'Craft for Windows',
-      'Craft for Vision Pro',
+      'Folio for iPhone',
+      'Folio for iPad',
+      'Folio for Mac',
+      'Folio for Windows',
+      'Folio for Vision Pro',
     ],
   },
 ];
@@ -81,7 +81,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-white/45">
-          <div>© 2025 Craft Docs Limited, Inc. All rights reserved.</div>
+          <div>© 2025 Folio Docs Limited, Inc. All rights reserved.</div>
           <div className="flex items-center gap-5">
             <span className="inline-flex items-center gap-1.5 text-white/65">
               <Globe size={13} />

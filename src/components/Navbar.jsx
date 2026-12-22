@@ -27,7 +27,7 @@ export default function Navbar() {
             : 'bg-white/72 backdrop-blur-md border-white/60 shadow-[0_4px_20px_-8px_rgba(17,17,19,0.08)]'
         }`}
       >
-        <a href="#top" className="shrink-0 flex items-center pr-1" aria-label="Craft Home">
+        <a href="#top" className="shrink-0 flex items-center pr-1" aria-label="Folio Home">
           <CraftLogo size="sm" />
         </a>
 
@@ -54,7 +54,7 @@ export default function Navbar() {
             href="#cta"
             className="inline-flex items-center justify-center rounded-full bg-[#111113] hover:bg-[#27272a] text-white text-[12px] font-semibold px-3.5 py-1.5 transition-colors shadow-sm"
           >
-            Try Craft Free
+            Try Folio Free
           </a>
         </div>
       </nav>

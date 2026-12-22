@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 const socials = [
   {
-    name: 'r/craftdocs',
+    name: 'r/foliodocs',
     desc: 'Stories, ideas, and tips',
     bg: 'bg-[#ff4500] text-white',
     descColor: 'text-white/85',
@@ -28,7 +28,7 @@ const socials = [
     ),
   },
   {
-    name: '@craftdocsapp',
+    name: '@foliodocsapp',
     desc: 'Stay up to date on our latest releases',
     bg: 'bg-[#111113] text-white',
     descColor: 'text-white/70',
@@ -37,7 +37,7 @@ const socials = [
     ),
   },
   {
-    name: '@craftdocs',
+    name: '@foliodocs',
     desc: 'Tips, tutorials, and feature deep dives',
     bg: 'bg-white text-[#111113] border border-black/[0.06]',
     descColor: 'text-[#71717a]',
@@ -66,7 +66,7 @@ export default function CommunitySection() {
             Stay in the loop
           </h2>
           <p className="text-[13px] sm:text-[14px] text-[#52525b]">
-            Join the community and learn how other people get the most out of Craft.
+            Join the community and learn how other people get the most out of Folio.
           </p>
         </motion.div>
 
