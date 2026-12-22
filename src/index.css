@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Newsreader", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-ink: #111113;
+  --color-ink-muted: #666670;
+  --color-surface-write: #a8c1fb;
+  --color-surface-plan: #fde891;
+  --color-surface-spaces: #bccffa;
+  --color-surface-folders: #c0e0f1;
+  --color-surface-collections: #c3e8cb;
+  --color-surface-cta: #9ad9a8;
+  --color-surface-cream: #fff9f0;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+    color: #111113;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: clip;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+}
+
+/* Soft painterly gouache card texture */
+.texture-write {
+  background-color: #a7c0fb;
+  background-image:
+    radial-gradient(120% 80% at 15% 10%, rgba(255, 255, 255, 0.28) 0%, transparent 55%),
+    radial-gradient(90% 90% at 88% 85%, rgba(120, 152, 238, 0.45) 0%, transparent 60%),
+    linear-gradient(135deg, #aec6fc 0%, #9ab6fa 52%, #b0c7fd 100%);
+}
+
+.texture-plan {
+  background-color: #fde992;
+  background-image:
+    radial-gradient(110% 70% at 8% 15%, rgba(255, 255, 255, 0.38) 0%, transparent 55%),
+    radial-gradient(100% 80% at 85% 90%, rgba(244, 206, 92, 0.42) 0%, transparent 55%),
+    linear-gradient(128deg, #feea96 0%, #f8df7c 60%, #fdec9e 100%);
+}
+
+.texture-mint {
+  background-color: #9ad9a8;
+  background-image:
+    radial-gradient(90% 90% at 15% 20%, rgba(255, 255, 255, 0.25) 0%, transparent 55%),
+    linear-gradient(125deg, #91d3a0 0%, #a4e0b1 50%, #8fcf9d 100%),
+    repeating-linear-gradient(
+      -18deg,
+      rgba(255, 255, 255, 0.08) 0px,
+      rgba(255, 255, 255, 0.08) 18px,
+      transparent 18px,
+      transparent 44px
+    );
+}
+
+/* Soft cloud wash behind Organize and Community */
+.cloud-wash {
+  background-image:
+    radial-gradient(45% 42% at 15% 45%, rgba(186, 221, 248, 0.48) 0%, transparent 72%),
+    radial-gradient(38% 36% at 86% 35%, rgba(196, 227, 250, 0.45) 0%, transparent 70%),
+    radial-gradient(48% 30% at 50% 85%, rgba(215, 236, 252, 0.35) 0%, transparent 75%);
+}
+
+/* Torn-paper soft drop shadow */
+.paper-shadow {
+  box-shadow:
+    0 1px 2px rgba(17, 17, 19, 0.04),
+    0 14px 34px -10px rgba(17, 17, 19, 0.12);
+}
+
+.card-soft-shadow {
+  box-shadow:
+    0 1px 3px rgba(17, 17, 19, 0.05),
+    0 18px 40px -18px rgba(17, 17, 19, 0.14);
+}
+
+/* Hide scrollbars cleanly */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth infinite marquee for Customization covers */
+@keyframes covers-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-covers-marquee {
+  display: flex;
+  width: max-content;
+  animation: covers-marquee 38s linear infinite;
+  will-change: transform;
+}
+
+.covers-marquee-wrap:hover .animate-covers-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-covers-marquee {
+    animation: none;
+  }
+}
+
+/* Seamless edge mask so collage splashes never show a box border */
+.collage-mask {
+  -webkit-mask-image: radial-gradient(ellipse 68% 68% at 50% 50%, #000 34%, transparent 94%);
+  mask-image: radial-gradient(ellipse 68% 68% at 50% 50%, #000 34%, transparent 94%);
+}
+
+
